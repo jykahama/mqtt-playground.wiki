@@ -8,6 +8,7 @@ Welcome to the mqtt-playground wiki!
 
 [Flashing ESP8266](FlashingESP8266)
 
+[MQTT and Node Red](NodeRedMQTT)
 
 **Google searches**
 
